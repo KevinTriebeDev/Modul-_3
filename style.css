@@ -1,0 +1,278 @@
+
+    
+     html {
+    scroll-behavior: smooth;
+    }
+        
+    
+    body {
+        margin: 0;
+        font-family: Raleway, sans-serif;
+
+    }
+
+    header {
+        position: absolute;
+        width: 100%;
+        height: 112px;
+        display: flex;
+        align-items: center;
+        padding-left: 160px;
+        padding-right: 160px;
+        box-sizing: border-box;
+        justify-content: space-between;
+    }
+
+    header img {
+        width: 64px;
+        height: 64px;
+    }
+
+
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 40px;
+        margin-left: auto;
+        align-items: center;
+    }
+
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-size: 24px;
+    }
+
+    .phone-btn {
+        background-color: #9F0908;
+        border: 2px solid #fcf9f9;
+        padding: 12px 24px;
+        border-radius: 10px;
+        color: white;
+        text-decoration: none;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .phone-btn:hover {
+        background-color: #e40909;
+
+    }
+    
+    .hero  {
+        background-image: url(img/hero_bg.jpg);
+        height: 100dvh;
+        background-size: cover;
+        background-position: center;
+        color: white;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 15rem 1rem;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+   .hero h1{
+        font-size: 96px;
+        font-weight: bold;
+        color: rgb(255, 255, 255);
+        margin: 0;
+
+    }
+
+    .hero p {
+        font-size: 24px;
+    }
+
+    .hto {
+        padding-top: 120px;
+        padding-left: 160px;
+        padding-right: 160px;
+    }
+
+    .hto h1 {
+
+        font-size: 80px;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 0px;
+        color: #9F0908;
+    }
+
+    .order-steps {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin: 64px auto 0;
+        
+    }
+
+    .order-step {
+    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .order-step img {
+        width: 128px;
+        height: 128px;
+        object-fit: contain;
+    }
+
+    .order-step h3 {
+        font-family: 'Economica', sans-serif;
+        font-size: 56px;
+        font-weight: bold;
+        margin-top: 16px;
+        margin-bottom: 120px;
+    }
+
+    .menu {
+    position: absolute; 
+    }
+
+    .menu img {
+        width: 100%;
+  
+    }
+
+    .menu h1 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        font-size: 80px;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 120px;
+        margin-bottom: 64px;
+        color: #9F0908;
+    }
+
+    .ourMenu {
+    background-image: url(img/section_our_menu_bg.jpg);
+    padding-top: 120px;
+    padding-bottom: 120px;
+    padding-left: 160px;  
+    padding-right: 160px;
+
+    }
+
+    .ourMenu h2 {
+        font-size: 80px;
+        font-weight: bold;
+        text-align: center;
+        color: #9F0908;
+        margin: 0 0 0 0;
+        padding-bottom: 8px;
+    }
+
+    .ourMenu img {
+        width: 352px;
+        height: 352px;
+    }
+
+    .ramenLeft {
+        display: flex;
+        align-items: center;
+        padding-top: 56px; 
+        gap: 80px;
+    }
+
+    .ramenRight {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        padding-top: 56px;
+        gap: 80px;
+    }
+
+    th {
+        font-family: Economica, sans-serif;
+        font-size: 56px;
+        font-weight: bold;
+        padding-bottom: 16px;
+        text-align: center;
+        margin-left: 16px;
+
+    }
+    td {
+        font-size: 32px;
+        padding-bottom: 8px;
+        text-align: left;
+        font-weight: bold;
+        color: #675E54;
+    }
+
+    .findUsAt {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 120px;
+    }
+
+    .findUsAt h1 {
+        font-size: 80px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 8px;
+        margin: 0;
+        color: #9F0908;
+
+    }
+
+    .findUsAt p {
+        font-size: 24px;
+        color: #000000;
+        display: flex;
+        align-items: center;
+        padding-bottom: 64px;
+        margin: 0;
+
+    }
+
+    .findUsAt p::before {
+        content: '';
+        width: 24px;
+        height: 24px;
+        background-image: url('img/map_marker.png');
+        background-size: contain;
+        background-repeat: no-repeat;
+        margin-right: 8px;
+        display: inline-block;
+    }
+
+    .findUsAt img {
+        display: none;
+    }
+
+    iframe {
+        width: 100%;
+        height: 450px;
+        border: 0;
+        margin-bottom: 10px;
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #0A141E;
+        height: 144px;
+    }
+
+    footer .srmt_img {
+        height: 40px;
+        margin-left: 160px;
+        
+    }
+    footer .social {
+        height: 40px;
+
+    } 
+
+    .socialDiv {
+        margin-right: 160px;
+    }
